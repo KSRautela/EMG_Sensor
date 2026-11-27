@@ -1,0 +1,11 @@
+# KiCad backup history (nested git repo)
+hardware/.history/
+
+# LTspice raw output files
+simulation/*.raw
+simulation/*.log
+simulation/*.op.raw
+
+# OS
+Thumbs.db
+.DS_Store
